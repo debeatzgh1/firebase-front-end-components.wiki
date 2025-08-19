@@ -1,0 +1,4 @@
+This repository provides a curated collection of front-end UI components designed to seamlessly integrate with Firebase-based applications. Developed by Beatzde4 Blog, these components leverage modern web technologies including HTML5, CSS3, JavaScript, and Tailwind CSS to deliver flexible, reusable, and visually appealing UI/UX elements. Ideal for web developers looking to enhance their Firebase projects with ready-to-use design blocks, this collection covers a range of components for dashboards, forms, authentication screens, and more. All components are open-source under the GNU GPL v3.0 license, making them free to use and customize for your own projects.
+
+For live demos and additional documentation, visit the project homepage:  
+https://beatzde4.blogspot.com/p/firebase-curated-front-end-components.html
